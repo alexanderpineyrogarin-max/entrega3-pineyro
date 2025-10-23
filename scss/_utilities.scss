@@ -1,0 +1,18 @@
+// Utilities generadas con operadores
+@use "sass:map";
+
+$category-colors: (
+  playa: #00c2ff,
+  aventura: #22c55e,
+  ciudad: #a78bfa
+);
+
+@each $name, $color in $category-colors {
+  .u-badge-#{$name} {
+    background: rgba($color, .15);
+    color: $color;
+    padding: .25rem .5rem;
+    border-radius: 999px;
+    font-size: .875rem;
+  }
+}

@@ -1,0 +1,40 @@
+// Componentes
+.vm-navbar-brand { letter-spacing: .3px; }
+
+.vm-btn {
+  @include button-like;
+}
+
+%card-base {
+  @include card-surface;
+  padding: 1.25rem;
+}
+
+.vm-card {
+  @extend %card-base;
+  h3, h2 { margin-bottom: .5rem; }
+  p { color: $muted; }
+}
+
+.vm-checklist {
+  list-style: none;
+  padding-left: 0;
+  li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: .5rem;
+    &:before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: $primary;
+    }
+  }
+}
+
+.vm-form {
+  .form-control, .form-select {
+    border-radius: $radius-lg;
+  }
+}

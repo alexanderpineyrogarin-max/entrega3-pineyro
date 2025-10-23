@@ -1,0 +1,22 @@
+// Mixins
+@use "sass:map";
+
+@mixin respond-to($bp) {
+  @media (min-width: map.get($breakpoints, $bp)) {
+    @content;
+  }
+}
+
+@mixin button-like {
+  border-radius: $radius-lg;
+  font-weight: 600;
+  transition: transform .2s ease, box-shadow .2s ease;
+  &:hover { transform: translateY(-1px); box-shadow: $shadow-sm; }
+  &:active { transform: translateY(0); }
+}
+
+@mixin card-surface {
+  background: $surface;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-sm;
+}

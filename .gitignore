@@ -1,0 +1,8 @@
+# dependencias
+node_modules/
+# SO
+.DS_Store
+Thumbs.db
+# build artefacts
+*.map
+.sass-cache/

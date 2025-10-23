@@ -1,0 +1,22 @@
+/* Compilado desde scss/main.scss */
+*{box-sizing:border-box}html,body{overflow-x:hidden}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial,'Noto Sans','Apple Color Emoji','Segoe UI Emoji';color:#1f2937;background:#f8fafc;line-height:1.6}img{max-width:100%;height:auto;display:block}a{text-decoration:none}
+.vm-main{padding-block:2rem}
+.vm-hero{padding-block:3rem}
+.vm-hero .vm-hero-card{background:#fff;border-radius:1rem;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.vm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.vm-flex{display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center}
+.vm-flex>*{flex:1 1 320px}
+.vm-footer{background:#fff}
+.vm-navbar-brand{letter-spacing:.3px}
+.vm-btn{border-radius:1rem;font-weight:600;transition:transform .2s ease,box-shadow .2s ease}
+.vm-btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.vm-btn:active{transform:translateY(0)}
+.vm-card{background:#fff;border-radius:1rem;box-shadow:0 6px 18px rgba(0,0,0,.08);padding:1.25rem}
+.vm-card h3,.vm-card h2{margin-bottom:.5rem}.vm-card p{color:#6b7280}
+.vm-checklist{list-style:none;padding-left:0}
+.vm-checklist li{position:relative;padding-left:1.5rem;margin-bottom:.5rem}
+.vm-checklist li:before{content:"✔";position:absolute;left:0;top:0;color:#0d6efd}
+.vm-form .form-control,.vm-form .form-select{border-radius:1rem}
+@keyframes vm-fade-up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.vm-anim{animation:vm-fade-up .5s ease both}
+@media (min-width:768px){.vm-main{padding-block:3rem}}

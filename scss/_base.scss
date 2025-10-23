@@ -1,0 +1,12 @@
+// Reset mínimo + base
+* { box-sizing: border-box; }
+html, body { overflow-x: hidden; }
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji';
+  color: $text;
+  background: $bg;
+  line-height: 1.6;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; }

@@ -1,0 +1,9 @@
+// Animaciones y transiciones
+@keyframes vm-fade-up {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.vm-anim {
+  animation: vm-fade-up .5s ease both;
+}

@@ -1,0 +1,25 @@
+// Layout general
+.vm-main { padding-block: $spacer-2; }
+
+.vm-hero {
+  padding-block: $spacer-3;
+  .vm-hero-card {
+    @include card-surface;
+  }
+}
+
+.vm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.vm-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+  > * { flex: 1 1 320px; }
+}
+
+.vm-footer { background: $surface; }
